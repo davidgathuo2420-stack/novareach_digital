@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NovaReach Digital | Services & Order</title>
+<meta name="description" content="NovaReach Digital services, prices, order form and bank transfer payment details.">
+<style>
+:root{--navy:#07172d;--navy2:#102746;--gold:#e8b84d;--white:#fff;--muted:#c6d2e1;--panel:#122943}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--navy);color:var(--white);line-height:1.6}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29405c;gap:15px;flex-wrap:wrap}
+.brand{font-size:1.25rem;font-weight:800;letter-spacing:.4px}.brand span{color:var(--gold)}
+nav a{color:#e9eef6;text-decoration:none;margin-left:18px;font-size:.95rem}
+.hero{padding:70px 7% 55px;background:linear-gradient(120deg,#07172d,#173657)}
+.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin:0 0 18px}.hero h1 span{color:var(--gold)}
+.hero p{max-width:700px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--gold);color:#07172d;font-weight:bold;text-decoration:none;padding:12px 20px;border-radius:8px;margin-top:12px}
+section{padding:48px 7%}.section-title{font-size:2rem;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid #2a4563;border-radius:14px;padding:22px}
+.card h3{margin:0 0 8px}.price{font-size:1.6rem;font-weight:800;color:var(--gold)}.card p{color:var(--muted)}
+.paybox{background:#102746;border:1px solid var(--gold);border-radius:14px;padding:25px;max-width:760px}
+.paybox .details{font-size:1.05rem}.paybox strong{color:var(--gold)}
+.note{color:var(--muted);font-size:.95rem}
+form{max-width:760px;background:var(--panel);padding:25px;border-radius:14px;border:1px solid #2a4563}
+label{display:block;margin:14px 0 6px;font-weight:bold}input,select,textarea{width:100%;padding:12px;border-radius:7px;border:1px solid #60748a;background:#f8fafc;color:#111;font:inherit}
+button{border:0;cursor:pointer;font:inherit}.btnbutton{background:var(--gold);padding:13px 20px;border-radius:8px;color:#07172d;font-weight:bold;margin-top:18px}
+footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #29405c}
+@media(max-width:600px){nav a{margin-left:9px}.hero{padding-top:45px}section{padding:38px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">NovaReach <span>Digital</span></div>
+  <nav><a href="#services">Services</a><a href="#payment">Payment</a><a href="#order">Order</a></nav>
+</header>
+<div class="hero">
+  <h1>Grow your brand.<br><span>Reach more customers.</span></h1>
+  <p>Professional digital services for businesses and entrepreneurs. Choose a service, place your order, and pay securely by bank transfer after confirming your order with us.</p>
+  <a class="btn" href="#services">Explore Our Services</a>
+</div>
+<section id="services">
+  <h2 class="section-title">Our Services & Prices</h2>
+  <p class="sub">Starter prices shown below. Larger or custom projects may receive a separate quote.</p>
+  <div class="grid">
+    <div class="card"><h3>Simple Business Poster</h3><div class="price">$2</div><p>A clean promotional graphic for a small business, product or offer.</p></div>
+    <div class="card"><h3>Social Media Caption</h3><div class="price">$2</div><p>A short, engaging caption for your business post or promotion.</p></div>
+    <div class="card"><h3>Poster + Caption</h3><div class="price">$5</div><p>A business poster paired with ready-to-use promotional text.</p></div>
+    <div class="card"><h3>Social Media Starter Pack</h3><div class="price">$10</div><p>A starter set of promotional content to help your business show up online.</p></div>
+    <div class="card"><h3>One-Page Website</h3><div class="price">From $50</div><p>A simple business landing page. Final quote depends on your requirements.</p></div>
+    <div class="card"><h3>Digital Marketing & Content</h3><div class="price">Custom quote</div><p>Social media marketing, content creation, online brand growth and digital consultation.</p></div>
+  </div>
+</section>
+<section id="payment">
+  <h2 class="section-title">Bank Transfer Payment</h2>
+  <p class="sub">Please submit your order first. Contact us to confirm the final price and payment instructions before transferring funds.</p>
+  <div class="paybox">
+    <div class="details">
+      <p><strong>Bank:</strong> Equity Bank</p>
+      <p><strong>Account Name:</strong> David Kariuki</p>
+      <p><strong>Account Number:</strong> 0620185624497</p>
+    </div>
+    <p class="note">After payment, send your payment confirmation or transaction reference to NovaReach Digital on WhatsApp. We will confirm receipt before starting your work. Never send your bank PIN or password.</p>
+    <a class="btn" href="https://wa.me/254115607651?text=Hello%20NovaReach%20Digital%2C%20please%20confirm%20my%20order%20price%20and%20bank%20transfer%20payment%20details.">Confirm Payment on WhatsApp</a>
+  </div>
+</section>
+<section id="order">
+  <h2 class="section-title">Place Your Order</h2>
+  <p class="sub">Fill in the details below. Your order message will open in WhatsApp for you to send.</p>
+  <form id="orderForm">
+    <label for="name">Your name</label><input id="name" required placeholder="Full name">
+    <label for="contact">Email or WhatsApp number</label><input id="contact" required placeholder="How we can reach you">
+    <label for="business">Business / brand name</label><input id="business" placeholder="Business name (optional)">
+    <label for="service">Choose a service</label>
+    <select id="service" required>
+      <option value="">Select a service</option>
+      <option>Simple Business Poster — $2</option>
+      <option>Social Media Caption — $2</option>
+      <option>Poster + Caption — $5</option>
+      <option>Social Media Starter Pack — $10</option>
+      <option>One-Page Website — from $50</option>
+      <option>Digital Marketing & Content — custom quote</option>
+    </select>
+    <label for="details">Describe what you need</label><textarea id="details" rows="4" required placeholder="Tell us about your business, content, preferred style, deadline, etc."></textarea>
+    <label for="paymentMethod">Payment method</label><select id="paymentMethod"><option>Bank transfer — Equity Bank</option></select>
+    <button class="btnbutton" type="submit">Send Order on WhatsApp</button>
+  </form>
+</section>
+<footer>© NovaReach Digital · Professional digital services · WhatsApp: +254 115 607 651</footer>
+<script>
+document.getElementById('orderForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=`Hello NovaReach Digital! I want to place an order.\\nName: ${v('name')}\\nContact: ${v('contact')}\\nBusiness: ${v('business')||'Not provided'}\\nService: ${v('service')}\\nDetails: ${v('details')}\\nPayment method: ${v('paymentMethod')}\\nPlease confirm final price, delivery time and bank transfer payment instructions.`;
+ window.open('https://wa.me/254115607651?text='+encodeURIComponent(msg),'_blank');
+});
+</script>
+</body>
+</html>
